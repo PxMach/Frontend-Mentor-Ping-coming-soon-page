@@ -58,7 +58,7 @@ export default function Main() {
         </button>
       </div>
       <Image
-        className="mb-10"
+        className="mb-10 min-[31.2rem]:w-md"
         src="/illustration-dashboard.png"
         alt="illustration dashboard"
         width={350}
