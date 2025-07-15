@@ -53,6 +53,7 @@ export default function Main() {
           onClick={handleClick}
           className="bg-blue-500 shadow-md text-white rounded-4xl py-2 w-full text-center cursor-pointer hover:bg-blue-400 hover:shadow-blue-400 min-[31.2rem]:px-10"
           aria-label="Notify Me"
+          required
         >
           Notify Me
         </button>
